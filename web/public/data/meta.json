@@ -1,26 +1,26 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-04T07:47:56.446128+00:00",
+  "generated_at": "2026-12-04T16:53:32.225543+00:00",
   "source_runs": {
     "who_don": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-04T07:47:54.656293+00:00",
+      "fetched_at": "2026-12-04T16:53:29.085375+00:00",
       "items": 5,
       "error": null
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-04T07:47:55.552425+00:00",
+      "fetched_at": "2026-12-04T16:53:30.620589+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-04T07:47:55.966333+00:00",
-      "items": 43,
+      "fetched_at": "2026-12-04T16:53:31.685818+00:00",
+      "items": 50,
       "error": null
     }
   },
@@ -28,6 +28,6 @@
     "outbreaks": 1,
     "countries": 13,
     "timeline_points": 35,
-    "news": 49
+    "news": 56
   }
 }

@@ -1,5 +1,27 @@
 [
   {
+    "id": "6c1ee20e81755da224d246921b95df4a",
+    "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
+    "source": "European Centre for Disease Prevention and Control (ECDC)",
+    "published_at": "2026-12-07T09:53:51+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "9fd9a2a9a647db4547207299d157d58f",
+    "title": "Tristan da Cunha Government News Abroad: Hantavirus heroes welcome 'Team Tristan' - tristandc.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mNkdsb1hpQ05nYnZjRTAwalRlQk5ZQjlfekNYX1FxaUtUUHBRb3hBOFdTQkF1dGdmeWJYaG5PZ2VVQVpDWmpRcWFSd1lpTUZXRS03THR2UzExOFctYVB2Ty0wNjJMZWR1X2hkQWtxZUNoWTg3SnU1X2xn?oc=5",
+    "source": "tristandc.com",
+    "published_at": "2026-12-06T15:16:02+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "004e5c58e525c456eb6ef5ea0f814539",
     "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
@@ -44,17 +66,6 @@
     "country_iso3": []
   },
   {
-    "id": "9451550dd95b435a63bd9598d8bee82b",
-    "title": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQdIBqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQQ?oc=5",
-    "source": "Newswise",
-    "published_at": "2026-11-13T08:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "858e9f87e77820acf591c86a7b8a1e58",
     "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
@@ -66,10 +77,21 @@
     "country_iso3": []
   },
   {
-    "id": "f1a32c2a3b961ab54b54dcfaa7b0615a",
-    "title": "Two studies detail how the hantavirus outbreak spread on board the Hondius and link its genetic lineage to Patagonia - Science Media Centre España",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFA5WWxzUUFSWTBjemkyUkVZTTQwdFphbnVzbkZmYW9OQi1ReFJHUGtKYmRBVnZDN0pUeDdsbVlJcGYxTm5PZUFWVzR1T0EtU0RFeTJTZEV3RGZySVpNX2JvUGQyempxMGZnUWJLZlVPLW9TVUlyR1FVMUZwZzVSdmtaaUtHemxZSnh4U2hlOXRSQ093UTVJanNwUDdSZ05qWEg4MTYxb181S3FHc1BNc1l3eVBkZ0hWRU5HaVlNQUZScG8?oc=5",
-    "source": "Science Media Centre España",
+    "id": "9451550dd95b435a63bd9598d8bee82b",
+    "title": "Hantavirus on Board the M/V Hondius: Human-to-Human Transmission Confirmed | Newswise - Newswise",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQdIBqgFBVV95cUxQVEtBakx0UTlQUDBjUzd1d1pDelFCQnluUk5SQzViN3pvbUdLaE9oc0t3WGhfVkh5SUJSd2lPUXZkNmYxN0lja0FzU01qMDVnOXZ2SDdjUVFGczNubFBaZ2RFTHZRYVlNR0lFNHFhYk1ha2cwWnlvdVM3M2plZ1pvNkJmSVVqSkxqcmxTM205dVBCWTBtTENwTm9fYWN2NmIzeTVlWXhHbFpmQQ?oc=5",
+    "source": "Newswise",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "610f067e3d79a25bb2b2876e136a909c",
+    "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5",
+    "source": "Science | AAAS",
     "published_at": "2026-11-12T08:00:00+00:00",
     "tags": [
       "news"
@@ -298,17 +320,6 @@
     "country_iso3": []
   },
   {
-    "id": "e83aed71f1c35cae6d01223b3a7cf67a",
-    "title": "CDC says 41 across U.S. being monitored for hantavirus - American Hospital Association",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1pHT3VoTDFiV1hwZ05XU0R2aHNGVlBQRFJqeTk0b0xQUmtkWjczZUtVVmE3ZkYtSEJoVlZoRjBmbEc1Rk8wUUFmaEl6VVBvem4weHJTMG9xV1RCYlhIT0hMMF9rb090RHNIaXFSZTRIZ2k2WjYwV2huYWpQajR5b0pLNEdDbnZTTHJtWUw1RHRrRFNRZE0xZg?oc=5",
-    "source": "American Hospital Association",
-    "published_at": "2026-05-15T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "490faa9e2f34cd1fc2360ca088acb673",
     "title": "Hantavirus Outbreak 2026 - Johns Hopkins Medicine",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycG82MWo4bXhqZjRRZk9ldkJGVjVfVXd6c191UzN0djJMMDA3MXZiTTNyVEdIWC1OdzdCWFNtQTBXNzVQYk9zQXJIV015M2dJcGhFMHpCZnhwcjdBT3VySHJZdXhwS1BUY2FJ?oc=5",
@@ -402,17 +413,6 @@
     "title": "The Hantavirus Outbreak Is a Test Case for the U.S. Public Health Response - KFF",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzFBV2czM2ZRZlVETDFsSXBJOHlqT0dteXFScWtOZ2huNTFBY1RVUWNXYjk1OHlkUE9COUJ2Rkw4NkhqR1YwZ0cyTVBMYjF0V29QaHRWSF93dkJxaGRIXzZHUEZEZU16aGRCQnRpQUE1d1hfd0dzTGpERmg0WGhFM0Y2NXNoM1FsQ0FlNlVMc0pfREQwb2ZPZTlic0NwQ2UwTGd6NS12V2Z1U2wyYWc?oc=5",
     "source": "KFF",
-    "published_at": "2026-05-12T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "e0a6c08164da552049286f5b01cc9fb8",
-    "title": "Hantavirus outbreak grows to 11 cases, 9 confirmed - CIDRAP",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGVFcDdTODBzaHBCN2dxWG5mRkZTU0xsQ1laTFQyNGJQb3VPVVh6RGNvdlBLNmlaemJGdkhldE93MDVVa3VSMXFfSVF5SW5LSGNwb0ZobEhGd3ZaRU5oOUs5NUl4U1NSQktjM1NFbU5TcE1BV2ZMczBnZ0FtdVNGTWcxY0JBQnJJdmZsbA?oc=5",
-    "source": "CIDRAP",
     "published_at": "2026-05-12T07:00:00+00:00",
     "tags": [
       "news"

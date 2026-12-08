@@ -33,6 +33,17 @@
     "country_iso3": []
   },
   {
+    "id": "5811fac59f0f54e747b516865a344422",
+    "title": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamE4UDIwOVVjaFpzMFk2Y21fWHBZc0t1VDBnUUlKQkR4b2hWbDNNZFp5NjBHMjltN0xTdHBUT1M5bE9HX29WT3NJOS1YREtRWk1ndXU0Vy1NdjJyd0E2V0R3dEZiY25ybDFwRmtFXzY4UE1jb2RiTkE1M3BqcjBvRlM4M29SeG5xSjBJZlFNdTZ1YlZkOHkyV3RZZm55ZkV3YXZCMTBXcDk3ZHRfdEFlUEhOUkxidHJjalFnUmw3U2ItVXhDQm9hQnFiLW1ERXVXQlhBVg?oc=5",
+    "source": "Respiratory Therapy",
+    "published_at": "2026-11-25T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "3b0e5b9e9541bfefa42fca9391d66845",
     "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblZTM00wSDI1V281Z2tDOHA2OGxuaC1OX254WjZ5WU00RDVnalRpa0VUd1ZtNWxvdEQyeldWV1JQYVRENlVGeF9PaWZWNWwwVHVIU19VXzRfYXNrdjBjRkFDeWF6d0dOZHlScHNyT2dlY2QxV2ZFVWhPa3BRSnljQ1RnMXJYV1NpcElNektwLTZTTmQzQXVUNXNXclR0ZmctbWJOYlljd3FLSHRR?oc=5",
@@ -60,17 +71,6 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSjFyaDdKMTI2YnN4YlRVdnBUbnpOLWlhdWkwWXJNb1RXTldpT0NrSU5TU0Z6QkdmakN1V1N4Y3g5a29VcHNGWXNGbkphSEJTek1vZWJtOFNkcmJrOEw1MjRyNTFLeHZVNDlFV29ERWJxZGdZZEswbTRlTGg0YW5JZlRjVjRSOUt0dGFyMDBaYUgxUFIycWp1bkhUd0U2Z1lnTHpEUUNyUlpiN2dQbXphWG1XZ0VYd2VjYzNNOGctVmhkU21hWUxacGpCQ3B0Y01FQTVjbll0X01pd2VYVVJIUWpHNGxUTEZtZkE?oc=5",
     "source": "Respiratory Therapy",
     "published_at": "2026-11-16T08:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "858e9f87e77820acf591c86a7b8a1e58",
-    "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
-    "source": "Medical Xpress",
-    "published_at": "2026-11-13T08:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -420,6 +420,17 @@
     "country_iso3": []
   },
   {
+    "id": "e0a6c08164da552049286f5b01cc9fb8",
+    "title": "Hantavirus outbreak grows to 11 cases, 9 confirmed - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGVFcDdTODBzaHBCN2dxWG5mRkZTU0xsQ1laTFQyNGJQb3VPVVh6RGNvdlBLNmlaemJGdkhldE93MDVVa3VSMXFfSVF5SW5LSGNwb0ZobEhGd3ZaRU5oOUs5NUl4U1NSQktjM1NFbU5TcE1BV2ZMczBnZ0FtdVNGTWcxY0JBQnJJdmZsbA?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-05-12T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "8b56d7526b0245d7473fff0b84f30733",
     "title": "PAHO supports the international response to hantavirus pulmonary syndrome cases linked to a cruise ship in the Atlantic - Pan American Health Organization (PAHO)",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHZheEhrMnVrTnFjZkx6XzNQYlllc1BETGJwMTgxNUN5WVh5Qmkxdi1xVFNwZDRmWkdTeS1FQmtJcXBhaUlWNFkwa1hLZlA4OWNkaWEtTEpET0hxQjJKWGprYXI3eGhIZUdzQ2RNQzVhOE51Mmx0M0pxVDdRZUZSc0xBN1JZVkxET2c2VURGUlRZSGdMZXl4QlFnSlN6RU5CMVN6U1VybDI3cHFHMWYyMWpnUEJONUZJ?oc=5",
@@ -567,17 +578,6 @@
     "id": "81228fe9e3cb8435eb99f083d85558e1"
   },
   {
-    "id": "22efcfaeb3debc770665df28da4b8bb7",
-    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
-    "source": "NPR",
-    "published_at": "2026-05-07T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "97982af43cad61b15b610de28380362e",
     "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
@@ -589,10 +589,10 @@
     "country_iso3": []
   },
   {
-    "id": "18f4fbb2b159f1fd109a736335d2b7b6",
-    "title": "Hantavirus outbreak on cruise ship raises transmission concerns - University of California, Riverside",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUUwUEZnbloxa1VESjh1aTV3OExWTmtHZjBhRHViVk1zUjkyUE96YzBVR0FXQ0pkSXo2Nlo1MjAtZnFMZUF2RHVETDRxZXMyNW1KcmhwYlY1N29zaXRqejhLQmNXMDUxZzZtYTB6X1JjeGhMT1NYWkVRRngtaFRxYzlzbVRtaVBOaE1uWXhacHYxOWVaSjFveWFxQlRqSF9HcE9n?oc=5",
-    "source": "University of California, Riverside",
+    "id": "22efcfaeb3debc770665df28da4b8bb7",
+    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
+    "source": "NPR",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -600,10 +600,10 @@
     "country_iso3": []
   },
   {
-    "id": "981f2ed2a6a97c7dee720e88289c7a9e",
-    "title": "Hantavirus - Statement from the Virginia Department of Health - Virginia Department of Health (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm5SclRKdUpJaXF0aGZ5MWNzTkNYTWJUaWNSV2RoN0I2WTRSQXBCV3ZBejRycTdJQlNkeFpHQzlyRXNoOTFVTGdkVzFNRXNjeWtEb1o1VXJ5cjcyaU93YjlZRnhyOTVVN0pndHB1YzhTbWFELXRvWnlPLUR0RzR6azA2Z1BoYXNlV3Yxc1I3NDVLbUpxVmZ4X1VwdWY1cFRDUUt3QzFoelU?oc=5",
-    "source": "Virginia Department of Health (.gov)",
+    "id": "18f4fbb2b159f1fd109a736335d2b7b6",
+    "title": "Hantavirus outbreak on cruise ship raises transmission concerns - University of California, Riverside",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUUwUEZnbloxa1VESjh1aTV3OExWTmtHZjBhRHViVk1zUjkyUE96YzBVR0FXQ0pkSXo2Nlo1MjAtZnFMZUF2RHVETDRxZXMyNW1KcmhwYlY1N29zaXRqejhLQmNXMDUxZzZtYTB6X1JjeGhMT1NYWkVRRngtaFRxYzlzbVRtaVBOaE1uWXhacHYxOWVaSjFveWFxQlRqSF9HcE9n?oc=5",
+    "source": "University of California, Riverside",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

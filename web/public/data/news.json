@@ -88,6 +88,17 @@
     "country_iso3": []
   },
   {
+    "id": "858e9f87e77820acf591c86a7b8a1e58",
+    "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
+    "source": "Medical Xpress",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "610f067e3d79a25bb2b2876e136a909c",
     "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5",
@@ -126,17 +137,6 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VV3g1TzVtQWh6bnN2TlQ3OUluczIwdnE0aWVYZkg1Mk5Pb1BjbWR0Vzk5dDBGVEhka0lwT3oyWE94VXdPMlRFRzhyWHNOcjhYQzdaU0hBZ3p5azNvS1dr?oc=5",
     "source": "Nature",
     "published_at": "2026-09-14T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "126cd1fc135d3793b9c16a20a3ea9c7b",
-    "title": "National Quarantine Unit (NQU) & Hantavirus Response - National Emerging Special Pathogens Training & Education Center",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlh5MmRkSzdSeV9BT0NFR1A5MnJkejV2cmJVeW1ySGZPNFFFc2ZBaUpJNkJ3amJMR2M4OGVaZ0ZiYjlkT2ZzTm8wZGpBLTB6SFNlaDdhQzdzQmFfaTFNa24xM2lzSjZyQnJ0QUQwYlZhOWxZRk9TRzkwT3IxQjNBUHFFSno?oc=5",
-    "source": "National Emerging Special Pathogens Training & Education Center",
-    "published_at": "2026-08-24T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -193,17 +193,6 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemJtTTFqM3JONmktSzlRV1drOVoxaG9oZG45Y1MydXdUYm1WUjdaMXQxeWZOLW9tNjlMWXRmd1ZYQ05hU1VTUzVOSXY2Y0xNV2VQSnZjTTNVNElPVkUya0ZKTWZPOE5wUVV0NGY5WDJlSGZ0Zk1KNmRxYzRkeXZ5dG11VEtoOVktdkl2Sm1LVjZiRzFrNkFodXoyMFplZEhnR0l2N2dUWXdGeVRUUlRQclhuNjdLLU81anc?oc=5",
     "source": "Science | AAAS",
     "published_at": "2026-06-11T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "b3c3f02d4df7f16dc2e7ef154c690a98",
-    "title": "Single-dose mRNA vaccines against Andes hantavirus - The Lancet",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0hJZWN2YWM0eG1HemZJY2tUZGs2enlZaTd1aHBpQzhMUjhuVV9IN2txb3B6VFdSWXp1NkNwMXZuSkRsWnZYcWJ6MUlOVW9wSnZPNHY1Nk1oV2R6LW1lUlJzbXRLTkE0Z09Vbk4tSEFHRFNUQUM5ell1aTY5eVdhTThUU1Q5dlVqTmln?oc=5",
-    "source": "The Lancet",
-    "published_at": "2026-06-10T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -353,10 +342,10 @@
     "country_iso3": []
   },
   {
-    "id": "a16f4723208522b596bf66da93249e28",
-    "title": "2026 Multi-country Andes Strain Hantavirus Outbreak Associated with a Cruise Ship - KDHE.ks.gov",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GTER5Q0RUVU9HclFnUmVrMnFNZkxMR2lNS0VXekpyWFU4cFZNUVVIa0RwY2JjbS1jY0JodlFwT2VjeXB6NE0wMHotYVpXXzJROXNkQV9JblVfLW1EbGdTNg?oc=5",
-    "source": "KDHE.ks.gov",
+    "id": "4e2c50c0f81502249ee2531fea33f59e",
+    "title": "CDC: Risk to general public from hantavirus is low - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0d1bzlLVWQ0b2Y0T29vV25Ec1VUZ19ZbUZ5TlU1UkZqdVdoVmc3VXFNZmVoZUt0MVhDM1VCN3dhYm1wVkMyVVBJb1FDZE5lQ0k5TkQ2SGFxMGpneE1zT3NXUUVmbENyWFhBbmpBVHJpS2lPMEpzaDFFbjFxUzNiNFN3?oc=5",
+    "source": "CIDRAP",
     "published_at": "2026-05-13T07:00:00+00:00",
     "tags": [
       "news"
@@ -364,10 +353,10 @@
     "country_iso3": []
   },
   {
-    "id": "4e2c50c0f81502249ee2531fea33f59e",
-    "title": "CDC: Risk to general public from hantavirus is low - CIDRAP",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0d1bzlLVWQ0b2Y0T29vV25Ec1VUZ19ZbUZ5TlU1UkZqdVdoVmc3VXFNZmVoZUt0MVhDM1VCN3dhYm1wVkMyVVBJb1FDZE5lQ0k5TkQ2SGFxMGpneE1zT3NXUUVmbENyWFhBbmpBVHJpS2lPMEpzaDFFbjFxUzNiNFN3?oc=5",
-    "source": "CIDRAP",
+    "id": "a16f4723208522b596bf66da93249e28",
+    "title": "2026 Multi-country Andes Strain Hantavirus Outbreak Associated with a Cruise Ship - KDHE.ks.gov",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GTER5Q0RUVU9HclFnUmVrMnFNZkxMR2lNS0VXekpyWFU4cFZNUVVIa0RwY2JjbS1jY0JodlFwT2VjeXB6NE0wMHotYVpXXzJROXNkQV9JblVfLW1EbGdTNg?oc=5",
+    "source": "KDHE.ks.gov",
     "published_at": "2026-05-13T07:00:00+00:00",
     "tags": [
       "news"
@@ -549,6 +538,17 @@
     "country_iso3": []
   },
   {
+    "id": "0679e26ba73fd8f23951cfad7bdd4570",
+    "title": "New Mexico health officials reassure residents about hantavirus risk following cruise ship outbreak - Source New Mexico",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeUFsSVZGNXM3ZHFiaGxFa3lSMmY3REE5OU5naXRVcjVEZWtEbUV5TGw3bjg2dEFqMU9tYTZjX0pwVnpwTnVrSlNvNi05VDgwSVBNZGZHYktDeHZBcER5X2phd0tvTlotXy1IT1VwSUQ0enBNZnlmbjB1MDhmWGp2RzkwVjkxY2k5OHZkYlJBMUZRLUhLX0pjcDQzUnl1UFV0cWdUbm9KSjFyYVVHVWR1Y2Q2TUhyenc4VWsydWJaTTFDalRXWkxRaUktbGk?oc=5",
+    "source": "Source New Mexico",
+    "published_at": "2026-05-08T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "title": "Hantavirus cluster linked to cruise ship travel, Multi-country",
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON600",
     "source": "WHO DON",
@@ -600,10 +600,10 @@
     "country_iso3": []
   },
   {
-    "id": "981f2ed2a6a97c7dee720e88289c7a9e",
-    "title": "Hantavirus - Statement from the Virginia Department of Health - Virginia Department of Health (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm5SclRKdUpJaXF0aGZ5MWNzTkNYTWJUaWNSV2RoN0I2WTRSQXBCV3ZBejRycTdJQlNkeFpHQzlyRXNoOTFVTGdkVzFNRXNjeWtEb1o1VXJ5cjcyaU93YjlZRnhyOTVVN0pndHB1YzhTbWFELXRvWnlPLUR0RzR6azA2Z1BoYXNlV3Yxc1I3NDVLbUpxVmZ4X1VwdWY1cFRDUUt3QzFoelU?oc=5",
-    "source": "Virginia Department of Health (.gov)",
+    "id": "82a1c916fa39d75adce3372333f8308b",
+    "title": "The Hantavirus Outbreak Is Serious. But It's No COVID, Health Officials Say - Time Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3FsZHA3ZDdRV0FSZTI3ZklHQmlRbDdUNjdNMHhDSVFGa1lkTFVmc0lJcE5zdzk5aUNQWDZwb1RYMVVTUkotV2V6Q3FjWi1VSlA1QkZOTElWbFhJNFg4dFpHVjBnb0ZkR2lVYzg0VXRRMkVKUnNRcVM3UkNZTGMxc0lEMGs?oc=5",
+    "source": "Time Magazine",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -611,10 +611,10 @@
     "country_iso3": []
   },
   {
-    "id": "619382b9e8e0da1aff92f2272f282a87",
-    "title": "Hantavirus outbreak on cruise ship not ‘another COVID’, WHO says - UN News",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEX1FvU2YzcHFsNU5icmIxT3lqelBjWG5HdVEyMUFtOFNaXzJ5RHZVNUVRWTg0b3d2azlhY2RVcDUxRDNMOFJPcjZpb3YxajB0elF2QmNXdw?oc=5",
-    "source": "UN News",
+    "id": "981f2ed2a6a97c7dee720e88289c7a9e",
+    "title": "Hantavirus - Statement from the Virginia Department of Health - Virginia Department of Health (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm5SclRKdUpJaXF0aGZ5MWNzTkNYTWJUaWNSV2RoN0I2WTRSQXBCV3ZBejRycTdJQlNkeFpHQzlyRXNoOTFVTGdkVzFNRXNjeWtEb1o1VXJ5cjcyaU93YjlZRnhyOTVVN0pndHB1YzhTbWFELXRvWnlPLUR0RzR6azA2Z1BoYXNlV3Yxc1I3NDVLbUpxVmZ4X1VwdWY1cFRDUUt3QzFoelU?oc=5",
+    "source": "Virginia Department of Health (.gov)",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

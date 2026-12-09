@@ -1,16 +1,5 @@
 [
   {
-    "id": "394d2dc3002c894a3bbb238d7a80abb5",
-    "title": "PJ.2.1, Nipah, Hantavirus, Measles And More: Infectious Disease Outbreaks That Kept The World On Alert In 2026 - Health and Me",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSDFJaGpxUS12Nmk0QzY2dnNvdVdoWS01ckdxYk5pbHVFMm12U3I5VzdzUVh5V3BKT01OOWZtUzBQdS1SU09VSWxOUUprZUliSlhhOUJSemU4TENUMzlOQ0NlRUVXUkFvVC1JblZmVEU2RG01eXFWRm82bnZTdDVMRm1KOGNCV2pmeW53SXk1LUtFNURLYjVGejBUOFZBUnBueGFxbU9vUERPd1czUGJhX1gtWG56M2lXVmdES1ZjNFNDRzIxampvYWxFRXpjQ0o5TEh6OHZkZkNHX0pLOU5MVnc2YTZWeksya290Tm52RmZhSUozZmRibWN5ZHk?oc=5",
-    "source": "Health and Me",
-    "published_at": "2026-12-08T17:34:57+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "6c1ee20e81755da224d246921b95df4a",
     "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
@@ -270,6 +259,17 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVJGb2J2SV9udUhMZDBTQ2cwYkttSXBOWm42WjIxY1hxZC1vYl9UVzY3X0wyVWlwUjM1ZFcwNFlpM2NPc2VCNnYtTTRrSTRsSXcxWUpkaXNJc3J1ZDF2dmxOcV8tWHhLZ1czd1VkdVhLU0I2VzI1REpqa0pRbjFVN3ZtWXlENnJja3BteHZwTFlhT09SQ2hPVlZHMDhYdzhOYVJPcHNLU25Db1NVUnRVb3Z1MU91Njg2YTlfdGt3?oc=5",
     "source": "Pan American Health Organization (PAHO)",
     "published_at": "2026-05-22T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "8b11f2dc2e9a9f0f26bc35b614634bb5",
+    "title": "2026 Current Hantavirus Situation - County of San Diego (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblpIZVBNek5tLWNrLWtrYW1nandBX2otVTRmdUtqQUs0M2QzUVJQU004YXRLZ3k5aVdFMk5XWWtURHNTalBOeUR0NkNfVFNvZm5zR29veUhSTVhpRkptbV9Pa2ZidHRXM2ZZZU52TUhoazNCWnNINEVnWnpldUFfcXhpbVVZaEdYUGNjS3JNQU8ySk1GeVdSbGlIWXB3LXdISFViNy1HNGRNTzc0M2RyUTJEQmVLRFM0OW94UW5NQ1Q?oc=5",
+    "source": "County of San Diego (.gov)",
+    "published_at": "2026-05-21T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -589,10 +589,10 @@
     "country_iso3": []
   },
   {
-    "id": "18f4fbb2b159f1fd109a736335d2b7b6",
-    "title": "Hantavirus outbreak on cruise ship raises transmission concerns - University of California, Riverside",
+    "id": "298bdebe64605d33d39cf5db3e5f6b19",
+    "title": "Hantavirus outbreak on cruise ship raises transmission concerns - UC Riverside",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUUwUEZnbloxa1VESjh1aTV3OExWTmtHZjBhRHViVk1zUjkyUE96YzBVR0FXQ0pkSXo2Nlo1MjAtZnFMZUF2RHVETDRxZXMyNW1KcmhwYlY1N29zaXRqejhLQmNXMDUxZzZtYTB6X1JjeGhMT1NYWkVRRngtaFRxYzlzbVRtaVBOaE1uWXhacHYxOWVaSjFveWFxQlRqSF9HcE9n?oc=5",
-    "source": "University of California, Riverside",
+    "source": "UC Riverside",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

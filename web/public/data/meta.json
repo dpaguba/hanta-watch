@@ -1,25 +1,25 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-11T20:43:14.701693+00:00",
+  "generated_at": "2026-12-12T10:58:24.960799+00:00",
   "source_runs": {
     "who_don": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-11T20:43:12.620596+00:00",
+      "fetched_at": "2026-12-12T10:58:22.760281+00:00",
       "items": 5,
       "error": null
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-11T20:43:13.659317+00:00",
+      "fetched_at": "2026-12-12T10:58:23.892595+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-11T20:43:14.212334+00:00",
+      "fetched_at": "2026-12-12T10:58:24.462192+00:00",
       "items": 50,
       "error": null
     }

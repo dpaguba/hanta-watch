@@ -11,17 +11,6 @@
     "country_iso3": []
   },
   {
-    "id": "9fd9a2a9a647db4547207299d157d58f",
-    "title": "Tristan da Cunha Government News Abroad: Hantavirus heroes welcome 'Team Tristan' - tristandc.com",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mNkdsb1hpQ05nYnZjRTAwalRlQk5ZQjlfekNYX1FxaUtUUHBRb3hBOFdTQkF1dGdmeWJYaG5PZ2VVQVpDWmpRcWFSd1lpTUZXRS03THR2UzExOFctYVB2Ty0wNjJMZWR1X2hkQWtxZUNoWTg3SnU1X2xn?oc=5",
-    "source": "tristandc.com",
-    "published_at": "2026-12-06T15:16:02+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "004e5c58e525c456eb6ef5ea0f814539",
     "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
@@ -104,6 +93,17 @@
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VV3g1TzVtQWh6bnN2TlQ3OUluczIwdnE0aWVYZkg1Mk5Pb1BjbWR0Vzk5dDBGVEhka0lwT3oyWE94VXdPMlRFRzhyWHNOcjhYQzdaU0hBZ3p5azNvS1dr?oc=5",
     "source": "Nature",
     "published_at": "2026-09-14T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "126cd1fc135d3793b9c16a20a3ea9c7b",
+    "title": "National Quarantine Unit (NQU) & Hantavirus Response - National Emerging Special Pathogens Training & Education Center",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlh5MmRkSzdSeV9BT0NFR1A5MnJkejV2cmJVeW1ySGZPNFFFc2ZBaUpJNkJ3amJMR2M4OGVaZ0ZiYjlkT2ZzTm8wZGpBLTB6SFNlaDdhQzdzQmFfaTFNa24xM2lzSjZyQnJ0QUQwYlZhOWxZRk9TRzkwT3IxQjNBUHFFSno?oc=5",
+    "source": "National Emerging Special Pathogens Training & Education Center",
+    "published_at": "2026-08-24T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -314,17 +314,6 @@
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45M3FneFFzUksyUUg3ZWQwUmZLY1l0Z3Vhd3ZPZW0yLWFBQ0VSR01DczNNZ1NwU1ZSc05JbEZtN1pKWDEzZ2NKZnRwcXJKZXpWMXc?oc=5",
     "source": "Unric",
     "published_at": "2026-05-17T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "490faa9e2f34cd1fc2360ca088acb673",
-    "title": "Hantavirus Outbreak 2026 - Johns Hopkins Medicine",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycG82MWo4bXhqZjRRZk9ldkJGVjVfVXd6c191UzN0djJMMDA3MXZiTTNyVEdIWC1OdzdCWFNtQTBXNzVQYk9zQXJIV015M2dJcGhFMHpCZnhwcjdBT3VySHJZdXhwS1BUY2FJ?oc=5",
-    "source": "Johns Hopkins Medicine",
-    "published_at": "2026-05-14T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -571,6 +560,17 @@
     "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
     "source": "World Health Organization (WHO)",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "64a53019d01b998bd14a3374e2b1db49",
+    "title": "IDSA Media Briefing: Hantavirus: What’s The Risk? - IDSA",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb2xZbG92WWVsUWlEaE5URjBmOEw1RF8yNVEwUjFFbEg4YTVzeUZJa1hxdVJfcnBySGtPX2tlTzZlbWF4T0FCeWo2LV9uVUh6WURFZmplN1ZySzJaemdxOV83SjYtRGVPNmlCay0yV3NZcHZxNl9UMzB0Q29wMTNkamlyTjRvQ3hIOHY0dmZLbHNVQzBH?oc=5",
+    "source": "IDSA",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

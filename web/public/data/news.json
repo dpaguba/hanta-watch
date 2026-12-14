@@ -505,6 +505,17 @@
     "country_iso3": []
   },
   {
+    "id": "cbaf381638b9453ad66409aabb02e9ff",
+    "title": "What we know about the hantavirus outbreak - Johns Hopkins University",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yZXl4RGMxcGtQN0l1UWxDVHdDeU9ub2N5TnNSM0paNERSYXZvdUFyelZFMFJpZFRuOWRmc1RrT3Q0STM5WFp6WUs3U1k4Uzl6dlNxV2tzLXpfckloUkE5aGF6ZzZuanRGeng0bC1TVUlvZmVJeGJCUERn?oc=5",
+    "source": "Johns Hopkins University",
+    "published_at": "2026-05-08T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "703c3683158546a7c8ae306b1aaa1a1f",
     "title": "Cruise ship at center of hantavirus outbreak to dock in Spain Sunday - CIDRAP",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjJJYWhaMGdMYXdIUlFiNlJieTdBUGFna0tRWDZjQ2dOZU45aFEzQ3FTTFVmRjdzbXpmTkRjUkFaR25sTENNREN3eml2V3g2LU94X256LUdXbnFXVm8wZTFtM1ZsQnZMSUpVeHZBR2piQXE4bm1taklrRVVPckhvbEVKUEpUaFlZWEMxeExKY2piYmoydDYzWG1B?oc=5",
@@ -567,17 +578,6 @@
     "country_iso3": []
   },
   {
-    "id": "64a53019d01b998bd14a3374e2b1db49",
-    "title": "IDSA Media Briefing: Hantavirus: What’s The Risk? - IDSA",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb2xZbG92WWVsUWlEaE5URjBmOEw1RF8yNVEwUjFFbEg4YTVzeUZJa1hxdVJfcnBySGtPX2tlTzZlbWF4T0FCeWo2LV9uVUh6WURFZmplN1ZySzJaemdxOV83SjYtRGVPNmlCay0yV3NZcHZxNl9UMzB0Q29wMTNkamlyTjRvQ3hIOHY0dmZLbHNVQzBH?oc=5",
-    "source": "IDSA",
-    "published_at": "2026-05-07T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "298bdebe64605d33d39cf5db3e5f6b19",
     "title": "Hantavirus outbreak on cruise ship raises transmission concerns - UC Riverside",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUUwUEZnbloxa1VESjh1aTV3OExWTmtHZjBhRHViVk1zUjkyUE96YzBVR0FXQ0pkSXo2Nlo1MjAtZnFMZUF2RHVETDRxZXMyNW1KcmhwYlY1N29zaXRqejhLQmNXMDUxZzZtYTB6X1JjeGhMT1NYWkVRRngtaFRxYzlzbVRtaVBOaE1uWXhacHYxOWVaSjFveWFxQlRqSF9HcE9n?oc=5",
@@ -589,10 +589,10 @@
     "country_iso3": []
   },
   {
-    "id": "82a1c916fa39d75adce3372333f8308b",
-    "title": "The Hantavirus Outbreak Is Serious. But It's No COVID, Health Officials Say - Time Magazine",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3FsZHA3ZDdRV0FSZTI3ZklHQmlRbDdUNjdNMHhDSVFGa1lkTFVmc0lJcE5zdzk5aUNQWDZwb1RYMVVTUkotV2V6Q3FjWi1VSlA1QkZOTElWbFhJNFg4dFpHVjBnb0ZkR2lVYzg0VXRRMkVKUnNRcVM3UkNZTGMxc0lEMGs?oc=5",
-    "source": "Time Magazine",
+    "id": "619382b9e8e0da1aff92f2272f282a87",
+    "title": "Hantavirus outbreak on cruise ship not ‘another COVID’, WHO says - UN News",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEX1FvU2YzcHFsNU5icmIxT3lqelBjWG5HdVEyMUFtOFNaXzJ5RHZVNUVRWTg0b3d2azlhY2RVcDUxRDNMOFJPcjZpb3YxajB0elF2QmNXdw?oc=5",
+    "source": "UN News",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -600,10 +600,10 @@
     "country_iso3": []
   },
   {
-    "id": "619382b9e8e0da1aff92f2272f282a87",
-    "title": "Hantavirus outbreak on cruise ship not ‘another COVID’, WHO says - UN News",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEX1FvU2YzcHFsNU5icmIxT3lqelBjWG5HdVEyMUFtOFNaXzJ5RHZVNUVRWTg0b3d2azlhY2RVcDUxRDNMOFJPcjZpb3YxajB0elF2QmNXdw?oc=5",
-    "source": "UN News",
+    "id": "82a1c916fa39d75adce3372333f8308b",
+    "title": "The Hantavirus Outbreak Is Serious. But It's No COVID, Health Officials Say - Time Magazine",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3FsZHA3ZDdRV0FSZTI3ZklHQmlRbDdUNjdNMHhDSVFGa1lkTFVmc0lJcE5zdzk5aUNQWDZwb1RYMVVTUkotV2V6Q3FjWi1VSlA1QkZOTElWbFhJNFg4dFpHVjBnb0ZkR2lVYzg0VXRRMkVKUnNRcVM3UkNZTGMxc0lEMGs?oc=5",
+    "source": "Time Magazine",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

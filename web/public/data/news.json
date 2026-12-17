@@ -4,7 +4,7 @@
     "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5",
     "source": "CIDRAP",
-    "published_at": "2026-12-15T23:01:53+00:00",
+    "published_at": "2026-12-16T00:37:06+00:00",
     "tags": [
       "news"
     ],
@@ -27,6 +27,17 @@
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
     "source": "Government.nl",
     "published_at": "2026-12-05T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "5811fac59f0f54e747b516865a344422",
+    "title": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamE4UDIwOVVjaFpzMFk2Y21fWHBZc0t1VDBnUUlKQkR4b2hWbDNNZFp5NjBHMjltN0xTdHBUT1M5bE9HX29WT3NJOS1YREtRWk1ndXU0Vy1NdjJyd0E2V0R3dEZiY25ybDFwRmtFXzY4UE1jb2RiTkE1M3BqcjBvRlM4M29SeG5xSjBJZlFNdTZ1YlZkOHkyV3RZZm55ZkV3YXZCMTBXcDk3ZHRfdEFlUEhOUkxidHJjalFnUmw3U2ItVXhDQm9hQnFiLW1ERXVXQlhBVg?oc=5",
+    "source": "Respiratory Therapy",
+    "published_at": "2026-11-25T08:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -398,17 +409,6 @@
     "country_iso3": []
   },
   {
-    "id": "6ecbba4269bb446ac4e66ebfd33f3eb0",
-    "title": "The Hantavirus Outbreak Is a Test Case for the U.S. Public Health Response - KFF",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNzFBV2czM2ZRZlVETDFsSXBJOHlqT0dteXFScWtOZ2huNTFBY1RVUWNXYjk1OHlkUE9COUJ2Rkw4NkhqR1YwZ0cyTVBMYjF0V29QaHRWSF93dkJxaGRIXzZHUEZEZU16aGRCQnRpQUE1d1hfd0dzTGpERmg0WGhFM0Y2NXNoM1FsQ0FlNlVMc0pfREQwb2ZPZTlic0NwQ2UwTGd6NS12V2Z1U2wyYWc?oc=5",
-    "source": "KFF",
-    "published_at": "2026-05-12T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "8b56d7526b0245d7473fff0b84f30733",
     "title": "PAHO supports the international response to hantavirus pulmonary syndrome cases linked to a cruise ship in the Atlantic - Pan American Health Organization (PAHO)",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHZheEhrMnVrTnFjZkx6XzNQYlllc1BETGJwMTgxNUN5WVh5Qmkxdi1xVFNwZDRmWkdTeS1FQmtJcXBhaUlWNFkwa1hLZlA4OWNkaWEtTEpET0hxQjJKWGprYXI3eGhIZUdzQ2RNQzVhOE51Mmx0M0pxVDdRZUZSc0xBN1JZVkxET2c2VURGUlRZSGdMZXl4QlFnSlN6RU5CMVN6U1VybDI3cHFHMWYyMWpnUEJONUZJ?oc=5",
@@ -512,10 +512,10 @@
     "id": "81228fe9e3cb8435eb99f083d85558e1"
   },
   {
-    "id": "97982af43cad61b15b610de28380362e",
-    "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
-    "source": "World Health Organization (WHO)",
+    "id": "22efcfaeb3debc770665df28da4b8bb7",
+    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
+    "source": "NPR",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -523,10 +523,10 @@
     "country_iso3": []
   },
   {
-    "id": "22efcfaeb3debc770665df28da4b8bb7",
-    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
-    "source": "NPR",
+    "id": "97982af43cad61b15b610de28380362e",
+    "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
+    "source": "World Health Organization (WHO)",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -549,17 +549,6 @@
     "title": "Hantavirus outbreak on cruise ship not ‘another COVID’, WHO says - UN News",
     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEX1FvU2YzcHFsNU5icmIxT3lqelBjWG5HdVEyMUFtOFNaXzJ5RHZVNUVRWTg0b3d2azlhY2RVcDUxRDNMOFJPcjZpb3YxajB0elF2QmNXdw?oc=5",
     "source": "UN News",
-    "published_at": "2026-05-07T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
-    "id": "64a53019d01b998bd14a3374e2b1db49",
-    "title": "IDSA Media Briefing: Hantavirus: What’s The Risk? - IDSA",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb2xZbG92WWVsUWlEaE5URjBmOEw1RF8yNVEwUjFFbEg4YTVzeUZJa1hxdVJfcnBySGtPX2tlTzZlbWF4T0FCeWo2LV9uVUh6WURFZmplN1ZySzJaemdxOV83SjYtRGVPNmlCay0yV3NZcHZxNl9UMzB0Q29wMTNkamlyTjRvQ3hIOHY0dmZLbHNVQzBH?oc=5",
-    "source": "IDSA",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -604,6 +593,17 @@
     "title": "What is hantavirus? Here's what to know about how it spreads - National Geographic",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRU9sckxvVHZrdFhiWGJxMmZOWWRianhTcUFhZk5MLWdRcGxxUzBFRHlpeEc4Yzl4akp6TVAwOE9qTW93YlpTeVJSQ1lpYXBZazNmY2xaUmhRVkFIWHpsVXBUQ0NFTlFqT0h2UzViQnRYcHBRa0wxeENmdFdKSGJFeFRLc1ZUYlFCOHFJdQ?oc=5",
     "source": "National Geographic",
+    "published_at": "2026-05-06T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "64fe0728dc07716559be0727800aebf4",
+    "title": "What is hantavirus? Symptoms, transmission and treatment explained - University of Florida",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LYmd4ZF93RkhVMENLRzZYZXhIeUtpOWdXVkJ6WWV5R2c1a1VkTUxRSnJhakNaYUU3bHVhYkJPdThDTXhlTjRfX0JpYjFwNElQcUE?oc=5",
+    "source": "University of Florida",
     "published_at": "2026-05-06T07:00:00+00:00",
     "tags": [
       "news"

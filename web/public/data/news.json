@@ -1,5 +1,203 @@
 [
   {
+    "id": "eb68a3246e5070fa92fc287b6e2d6c58",
+    "title": "Top 5 Infectious Disease Content of 2026 - The American Journal of Managed Care",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RaWkwODZFMWRsazZZcGJuQ2xVTjdSekdvTXdPV1VWYnVUUE84eE1aSHk5QkpTTDB0anhqNFdxa1hYbHFXd3l3NjVYTFd0OFBLMWhwazNESlVzMXVCeVZzRzNocmNaSmdiQmNOeFpTaG02RVAy?oc=5",
+    "source": "The American Journal of Managed Care",
+    "published_at": "2026-12-17T18:14:22+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "dbcc616f86f2237bd466c64cbba1eeb6",
+    "title": "Scientists discover new hantavirus, plus a novel arenavirus that has likely been silently spreading for millions of years - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTFPVTZzSFVITEhLZTV4SWJVZXZWU2ZRbmhlNUl2b09vQ1doeFU2XzFQWEVzbFVCczJ1RktIODV6MDgtOWVyMk56Um05eFJ2YW8tdnZfeGZzY2xGa1RaSWMtLTRSUzVHb3pZTXdQQko3NGVBMmd3UzNIRXdMbk1pWDJEYVVHT2xuMmlkSEFNa0Z4cDhBck8zNUNZOFhfckRQY0piZmVRMWY3X3UyeV9MUHFVZ1hIcUI4V2hV?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-12-16T16:47:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "887d3213b67298b5704114267cc09bdd",
+    "title": "CEPI and Wellcome Leap project to accelerate next-generation RNA vaccine production - CEPI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVlPWmMxd3VhREt0Tl9WUEwwZy1QWjF6SkMweURLb1R1Q0o1eXhIb3JQZ1pqNlRSdmluaWNsXzQ2NzRqNDZXdGkwZEtqNWNpYVZIRk9DZ0haWk9JMVJXNU9tNmNPal81cERkSTM1VnNKYnhzTnladzY2ZElPWDM1cWRUM2U5bENLVXJmMEE4dUljVlBfdTNXZTE1N01kdw?oc=5",
+    "source": "CEPI",
+    "published_at": "2026-12-16T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "6c1ee20e81755da224d246921b95df4a",
+    "title": "Hantavirus - timeline - European Centre for Disease Prevention and Control (ECDC)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1B2ZnNsYzNKQWZabVlTR3FxY1FvaEtiLXhoQm1XRVpXUmh1Zm4tc002RG9lYWRSRHgtaldIUUxhVmVhTFU4Ung4OWh1LXd3Z1RtMTFkdnJ2T0Q4RkFBTFFIaFlMOUkydlJkQjFRR1ppUjcwRzJGR3laN0dhTUdDS09EUHFMM3VlcFMwcWdFZVRoMk1FYXB6bzZVYXgtd2s?oc=5",
+    "source": "European Centre for Disease Prevention and Control (ECDC)",
+    "published_at": "2026-12-07T09:53:51+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "004e5c58e525c456eb6ef5ea0f814539",
+    "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius - Government.nl",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlKZWxwMzV1YXpxRXV3dWFLUUhlSlhkZFV5aXVhb3NBUlRhSmxUQ0tINW5xVW9OUE9EamhFRGpGdXdCMThXNTJPUWI0bnpfUDlZMW1teUhQM2JYMXpGZENMVjA3TVkxZUtSMlpyMkhvQ0VGa2JYeEE3MVhkZnhaYUdLamJuZFoxUGVVcW1ueURxV21PRkg3WHA0ZFZ6allOaWhNRVN3alhvTzVjQ3ZiQ2lNci1vUEdKMkpHTWhXTE40T3BUY3RMQVYzU1BWSFo3U284?oc=5",
+    "source": "Government.nl",
+    "published_at": "2026-12-05T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "e05febedbd330cbd8d18f91eaf843b3f",
+    "title": "From viral entry to host-directed therapy: Mechanistic advances in hantavirus pathogenesis and prevention - the-innovation.org",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94eXN2UXNaTmhqTlZJbzVfaTR5b1dQVUtSM1hMQXRtVjJaclgteEtGWjFIR25tMmdCa3hZbEdRNDFSNmJfZGhLTkh2S2JjWEl3UWdmczN4aks2Sm5zZmpjU2JHNXVPd0pMTENTOXc5bTU2N2pJbnh1aA?oc=5",
+    "source": "the-innovation.org",
+    "published_at": "2026-12-03T11:34:07+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "5811fac59f0f54e747b516865a344422",
+    "title": "Studies Trace Cruise Ship Hantavirus to Patagonia - Respiratory Therapy",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamE4UDIwOVVjaFpzMFk2Y21fWHBZc0t1VDBnUUlKQkR4b2hWbDNNZFp5NjBHMjltN0xTdHBUT1M5bE9HX29WT3NJOS1YREtRWk1ndXU0Vy1NdjJyd0E2V0R3dEZiY25ybDFwRmtFXzY4UE1jb2RiTkE1M3BqcjBvRlM4M29SeG5xSjBJZlFNdTZ1YlZkOHkyV3RZZm55ZkV3YXZCMTBXcDk3ZHRfdEFlUEhOUkxidHJjalFnUmw3U2ItVXhDQm9hQnFiLW1ERXVXQlhBVg?oc=5",
+    "source": "Respiratory Therapy",
+    "published_at": "2026-11-25T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "3b0e5b9e9541bfefa42fca9391d66845",
+    "title": "Death on the high seas: scientists unravel how hantavirus spread aboard the MV Hondius - Gavi, the Vaccine Alliance",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQblZTM00wSDI1V281Z2tDOHA2OGxuaC1OX254WjZ5WU00RDVnalRpa0VUd1ZtNWxvdEQyeldWV1JQYVRENlVGeF9PaWZWNWwwVHVIU19VXzRfYXNrdjBjRkFDeWF6d0dOZHlScHNyT2dlY2QxV2ZFVWhPa3BRSnljQ1RnMXJYV1NpcElNektwLTZTTmQzQXVUNXNXclR0ZmctbWJOYlljd3FLSHRR?oc=5",
+    "source": "Gavi, the Vaccine Alliance",
+    "published_at": "2026-11-20T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "066f387dfe7f0c65ab7a04941a1a34d7",
+    "title": "Analysis finds no definitive link between hantavirus that caused cruise ship outbreak and outbreak strain in Argentina - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUC12X1hQMnNsV1hGY0l2TW9tQ2JlWnNIZFVVaFVNR3RDeHFVRWFjMEdmclAyb2VOaW5KQWYzS3NTNjBVWVVMQmEzT2NJSDdONEJVQ3FZYlMySDRoeGFEMk1rX3U0bVRlaGFSbUFVTGZxZVlTcDVOTGhIc3Eyd2FhUDFGemo5cUE3WXYzVTI1TzdUT2tCRWdtcWdrcWxqNDA3eDBNNlFfajM2cDNuTXFpWFRGMXN3ZjVjSm84NHg5MA?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "f7dab44235d51719b25cdba36b22b1f5",
+    "title": "Person-to-Person Hantavirus Transmission Confirmed on Cruise Ship - Respiratory Therapy",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSjFyaDdKMTI2YnN4YlRVdnBUbnpOLWlhdWkwWXJNb1RXTldpT0NrSU5TU0Z6QkdmakN1V1N4Y3g5a29VcHNGWXNGbkphSEJTek1vZWJtOFNkcmJrOEw1MjRyNTFLeHZVNDlFV29ERWJxZGdZZEswbTRlTGg0YW5JZlRjVjRSOUt0dGFyMDBaYUgxUFIycWp1bkhUd0U2Z1lnTHpEUUNyUlpiN2dQbXphWG1XZ0VYd2VjYzNNOGctVmhkU21hWUxacGpCQ3B0Y01FQTVjbll0X01pd2VYVVJIUWpHNGxUTEZtZkE?oc=5",
+    "source": "Respiratory Therapy",
+    "published_at": "2026-11-16T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "858e9f87e77820acf591c86a7b8a1e58",
+    "title": "Human-to-human hantavirus spread confirmed on cruise ship - Medical Xpress",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qN2FHSG4wendjaTZSTVhVcVVHc1pGZkY1VmVwam1yOGpBT3BkRDlGWTFzT3Vua18zVFhDdXRKb0dXQmIzSkZSbC1NWmxZdGdGTUFONnpESmJrN0dFRzhQYmlDUFNaU19CVE54dlAtdmNXZENPX2pfVmE3QWY?oc=5",
+    "source": "Medical Xpress",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "610f067e3d79a25bb2b2876e136a909c",
+    "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026 - Science | AAAS",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBua2R1eXdxeWFRcl9rRWRxUXBQaWhZN3c1Nk5xQjdjSXpUclNQbFJkTHJfbzV4MDYtS0JXNHQzUHZUTXBENmkyVWctVkZXVktyN1lyRFBQYW1VNllzY3hkNg?oc=5",
+    "source": "Science | AAAS",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "f620c2a4a84666b816644eb8debf4fdf",
+    "title": "Hantavirus Cruise Outbreak: No Detected Spread, Low Risk to Contacts - Forbes",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ3Z6UkI2bXU2a3BXN2d2emxyYUI5ZUNIM2VZcVVBR0tYT1d5d3lRSWJZc3EtTkwtaHE3VHcwZ1lnak8wdlgtRGNrSzltVWtlc1hQMkx5QlNoWE1oRGEzdlE2ek84eW1LQmg5RXgyZ3l4ejNiRE5mQnQ3NDNNNm1zSmlaR3dkRjJQRktIVXdsVmNvc01sWnRSMVQtSXRfdFR1MXdURzVaRWRnS0tnU05PaDBoUDRBY184ZjhFaVVB?oc=5",
+    "source": "Forbes",
+    "published_at": "2026-11-09T08:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "7dd9c489889d063cf3221d7a00c5e758",
+    "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5",
+    "source": "Nature",
+    "published_at": "2026-10-13T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "c30d38c35bdce7cab202fbd9bedb4ee2",
+    "title": "Hantavirus: biology, immune responses, and pathogenesis - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VV3g1TzVtQWh6bnN2TlQ3OUluczIwdnE0aWVYZkg1Mk5Pb1BjbWR0Vzk5dDBGVEhka0lwT3oyWE94VXdPMlRFRzhyWHNOcjhYQzdaU0hBZ3p5azNvS1dr?oc=5",
+    "source": "Nature",
+    "published_at": "2026-09-14T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "126cd1fc135d3793b9c16a20a3ea9c7b",
+    "title": "National Quarantine Unit (NQU) & Hantavirus Response - National Emerging Special Pathogens Training & Education Center",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONlh5MmRkSzdSeV9BT0NFR1A5MnJkejV2cmJVeW1ySGZPNFFFc2ZBaUpJNkJ3amJMR2M4OGVaZ0ZiYjlkT2ZzTm8wZGpBLTB6SFNlaDdhQzdzQmFfaTFNa24xM2lzSjZyQnJ0QUQwYlZhOWxZRk9TRzkwT3IxQjNBUHFFSno?oc=5",
+    "source": "National Emerging Special Pathogens Training & Education Center",
+    "published_at": "2026-08-24T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "84b3acc79ca7304617bfab53a46eae27",
+    "title": "Conserve O Gram 2/8: Hantavirus Disease Health and Safety Update - National Park Service (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDJFN2oxWWZJbHNXdi1QaTNrX3VtSmx0T0VaSjFCQ1E4ZHFBQmVoWEJwX0s0TXJQMWtHVGRhZGJZVkZsVHhkYzk3blVnbmFrMS16dVBGVkhoWmQ1R0ZNRURNc2VicE1laG1DRlFFaklHM3BHZkppU3Fuc3VIQnFCMXVLOVk5MjE1LS1BT2NGZXJIcDRxNlFYWF93NFg4cHNqQ1pIT0xXSQ?oc=5",
+    "source": "National Park Service (.gov)",
+    "published_at": "2026-08-04T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "1eb0c1f611d8eeaf02e777ba963c4de8",
+    "title": "After cruise ship outbreak, review examines how hantavirus affects the brain - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWFpISWdEa0kzWm1RTDU5dk85U09ZX2IwbjVweXlkMWZTMUpFSGpXYVVFcEhEaU45OU9uSk9sQ1BOaTVNVE1ZS1VMamx3a1lkWjVCLWFjQkQ0aGhoZkoyVGNwSDZ3T040WkpTc19VWXZXcG1jSVZTbXV2VzV0ZTlETTN1NlhSdDY1Sl9mZ0o3TElrQWVFWTFSQTNLWU9fdC1uT1E5UnRBWWJxUzRiX3c?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-07-20T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "efb3844dbb06bec1a74260c7c8e231e5",
     "title": "Hantavirus outbreak linked to cruise ship travel, Multi-locations",
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
@@ -8,6 +206,149 @@
     "tags": [
       "WHO",
       "official"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "bde1f528fd58f0c88533dd231877d8ee",
+    "title": "How did the cruise ship hantavirus outbreak start? Scientists are investigating new scenarios - Science | AAAS",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemJtTTFqM3JONmktSzlRV1drOVoxaG9oZG45Y1MydXdUYm1WUjdaMXQxeWZOLW9tNjlMWXRmd1ZYQ05hU1VTUzVOSXY2Y0xNV2VQSnZjTTNVNElPVkUya0ZKTWZPOE5wUVV0NGY5WDJlSGZ0Zk1KNmRxYzRkeXZ5dG11VEtoOVktdkl2Sm1LVjZiRzFrNkFodXoyMFplZEhnR0l2N2dUWXdGeVRUUlRQclhuNjdLLU81anc?oc=5",
+    "source": "Science | AAAS",
+    "published_at": "2026-06-11T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "e3d55776b3c810a68775a933e2d7f83d",
+    "title": "Vaccines and therapeutics for Andes hantavirus - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sVTRNZ1NPclZYX0IyTlBtQ3d0MkZSZHNTZV82dVJzNGFzZ09QOWhQeGVtdmI2U3RyZnN4dmRiZVg2SGI4bUUta0FkS0s4ek9IRnNQMV92Q2NLV2xpcUlr?oc=5",
+    "source": "Nature",
+    "published_at": "2026-06-09T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "5cf52940b5dd185a19c9188cf018799f",
+    "title": "Andes hantavirus – A primer - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjc2oyVG1YRUcyNVUwTkRhbTlTR2dhOXZza0gyWm00WjBldDNIdEFKZnQ0S0wzeUNxOTR3TXRPQmo4OUZYdkVHbkpRcm1fNWJsVzlRLWRwWXVZVmM2c0xv?oc=5",
+    "source": "Nature",
+    "published_at": "2026-06-05T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "6b7349f44271146431d99720496a5eb5",
+    "title": "How our immune cells combat Andes hantavirus - La Jolla Institute",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc1NzS2l4UG5nZ3RtTUJNenpveHdVSmhtOV9rMVhQS0ZRU0xkZ2RPNnBaNXdpY3lwUENES04yelhHdDZWUlBUTjU5cmlUandEN3NKc3ZmUUxyRkRHMHdXdGUyT1VqMnh6VEpYYjluVVZYQUY3LVJrVV8yVmJEQzBjQy1DX0NYOGdpYmcwX2xNb3Q?oc=5",
+    "source": "La Jolla Institute",
+    "published_at": "2026-05-26T21:23:02+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "d5fddbdfb9a13b603ce4ded27fd495e6",
+    "title": "Hantavirus: What People Should Know About the Rare but Serious Virus - National Academy of Medicine | NAM",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOC1oSnp5cHJZbG10NVE1UUJuWXdfdXY0ZWIyblpmejA2RTZObF90U05IaWp4ZU00aWIyT3VpV2dwaTF3V1g0TEJNc1NsbUgxY1ViUWxnR1NhZzZnUHU0TmZWSFZMYlluVHlTSW9MX1RGbnlYX01NdVc3WEl6eFNuakh6V2dPWFAtak5uaUF5YWhiWnpnVlJ6a0NfMlpJR2ZLVXduZA?oc=5",
+    "source": "National Academy of Medicine | NAM",
+    "published_at": "2026-05-22T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "3e7d6aeb2f69d328ed67cdcaf62b8299",
+    "title": "Clinical management of hantavirus infection, including Andes virus disease: Interim regional guidance for suspected or confirmed cases - PAHO/WHO - Pan American Health Organization (PAHO)",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVJGb2J2SV9udUhMZDBTQ2cwYkttSXBOWm42WjIxY1hxZC1vYl9UVzY3X0wyVWlwUjM1ZFcwNFlpM2NPc2VCNnYtTTRrSTRsSXcxWUpkaXNJc3J1ZDF2dmxOcV8tWHhLZ1czd1VkdVhLU0I2VzI1REpqa0pRbjFVN3ZtWXlENnJja3BteHZwTFlhT09SQ2hPVlZHMDhYdzhOYVJPcHNLU25Db1NVUnRVb3Z1MU91Njg2YTlfdGt3?oc=5",
+    "source": "Pan American Health Organization (PAHO)",
+    "published_at": "2026-05-22T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "8b11f2dc2e9a9f0f26bc35b614634bb5",
+    "title": "2026 Current Hantavirus Situation - County of San Diego (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblpIZVBNek5tLWNrLWtrYW1nandBX2otVTRmdUtqQUs0M2QzUVJQU004YXRLZ3k5aVdFMk5XWWtURHNTalBOeUR0NkNfVFNvZm5zR29veUhSTVhpRkptbV9Pa2ZidHRXM2ZZZU52TUhoazNCWnNINEVnWnpldUFfcXhpbVVZaEdYUGNjS3JNQU8ySk1GeVdSbGlIWXB3LXdISFViNy1HNGRNTzc0M2RyUTJEQmVLRFM0OW94UW5NQ1Q?oc=5",
+    "source": "County of San Diego (.gov)",
+    "published_at": "2026-05-21T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "03d7920e86590c1fbc907591cc7e53f0",
+    "title": "WHO Health Emergencies EPI-WIN webinar: Hantavirus in Focus I: what we know and what it means - World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYlFKTmFYZ01HWlZ0bjNERmFrcG5mMU1oclNSQnk2SU1aM2xlTkY5NDVmcmh4WWpTWTUyVHltSFJGa1gtMUctSjYtY3NqcUYxcEZBcDhZWkRBemYxSHhFcVRjNm9uZEV6eEFnMUdDZHdWTEY1MlhpWGVpRHI5WDlRQTJKTmM3aE91S0lYR1ZQQlU3T0ZMSWRxZ3JTSGU4Yk5ITFY2ZDlPdVoyd3NtVUlLY2Vab2VQbVVQNklMcjd4Q21RZw?oc=5",
+    "source": "World Health Organization (WHO)",
+    "published_at": "2026-05-20T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "87ed16fdb111fd592f65e9ef4dffe7d4",
+    "title": "Hantavirus: What you need to know - Virginia Department of Health (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWmJKQmFMcm1KYVpHZlh6aEd5MnVzLXFvQzJSc1R5UzFTRllDdUZibU8wOW1yYll1b0xncERIX2FHQUk0WWFxaEZrbGZscHVTRHZuWmZtc3ByR2hKRTlNbmZoeEhqVDRkV1JnM0FXVFVNZUxWWE95RDJHai1Qb2RaYlFTY0FhYTdI?oc=5",
+    "source": "Virginia Department of Health (.gov)",
+    "published_at": "2026-05-19T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "cec31af38bdfeabfeeb72c24faa4c12e",
+    "title": "2026 Hantavirus Outbreak: Testing for Potential Infection - Centers for Disease Control and Prevention | CDC (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QSW9Ib29RUFhsNUh1c1NTXy1BNTE3aFYtM0ZDblROUk8teV96UTU1c0lZTU1vSU44b2J1dm5kZF9jTEJiNUVleVBPQllZMkVFXzA5d2ZNeGZveTkxRHc?oc=5",
+    "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_at": "2026-05-18T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "490faa9e2f34cd1fc2360ca088acb673",
+    "title": "Hantavirus Outbreak 2026 - Johns Hopkins Medicine",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycG82MWo4bXhqZjRRZk9ldkJGVjVfVXd6c191UzN0djJMMDA3MXZiTTNyVEdIWC1OdzdCWFNtQTBXNzVQYk9zQXJIV015M2dJcGhFMHpCZnhwcjdBT3VySHJZdXhwS1BUY2FJ?oc=5",
+    "source": "Johns Hopkins Medicine",
+    "published_at": "2026-05-14T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "a16f4723208522b596bf66da93249e28",
+    "title": "2026 Multi-country Andes Strain Hantavirus Outbreak Associated with a Cruise Ship - KDHE.ks.gov",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GTER5Q0RUVU9HclFnUmVrMnFNZkxMR2lNS0VXekpyWFU4cFZNUVVIa0RwY2JjbS1jY0JodlFwT2VjeXB6NE0wMHotYVpXXzJROXNkQV9JblVfLW1EbGdTNg?oc=5",
+    "source": "KDHE.ks.gov",
+    "published_at": "2026-05-13T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "4e2c50c0f81502249ee2531fea33f59e",
+    "title": "CDC: Risk to general public from hantavirus is low - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM0d1bzlLVWQ0b2Y0T29vV25Ec1VUZ19ZbUZ5TlU1UkZqdVdoVmc3VXFNZmVoZUt0MVhDM1VCN3dhYm1wVkMyVVBJb1FDZE5lQ0k5TkQ2SGFxMGpneE1zT3NXUUVmbENyWFhBbmpBVHJpS2lPMEpzaDFFbjFxUzNiNFN3?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-05-13T07:00:00+00:00",
+    "tags": [
+      "news"
     ],
     "country_iso3": []
   },
@@ -46,6 +387,39 @@
     "id": "a25f8f68ddded4c798386de60ca1eef2"
   },
   {
+    "id": "fb7e2d1252b3337128ad9d9aa676051a",
+    "title": "Five things to know about hantavirus from a Stanford Medicine expert - Stanford Medicine",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcU9yeGhXN3pfTHZHalRLTGhQUE05YndBQWtzWmZ1b0NHZFVXX0phcVl1ekltS1czSnhXQnFZWnFaU2JEMzBibkdpOTItVkRYb1NyYVd0U2NCTU9yMnNsSG9SSWJndm9uMkZ1WWU2UW5Sa2ZQMVpkaFdFVjZiWGI4czNCS3JxcklSVjhPWTRxNmxUNmE3a2p0Tw?oc=5",
+    "source": "Stanford Medicine",
+    "published_at": "2026-05-12T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "0d2cb65a71d4ef44a629a9f9c230af91",
+    "title": "KDHE Monitoring Individuals with Andes Hantavirus Exposure - KDHE.ks.gov",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SUVyVTlPT3c3UUlKdGxrQjRMb0t0NEpuNk5UY3pBdUg4YXhuUjdGOEl1V1hRQ0c1VGw5SFlQVDRNZ2VmMFF0OTk0M0NDbS15bTlrSzJWUEVtTU5VNUY4bw?oc=5",
+    "source": "KDHE.ks.gov",
+    "published_at": "2026-05-12T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "8b56d7526b0245d7473fff0b84f30733",
+    "title": "PAHO supports the international response to hantavirus pulmonary syndrome cases linked to a cruise ship in the Atlantic - Pan American Health Organization (PAHO)",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHZheEhrMnVrTnFjZkx6XzNQYlllc1BETGJwMTgxNUN5WVh5Qmkxdi1xVFNwZDRmWkdTeS1FQmtJcXBhaUlWNFkwa1hLZlA4OWNkaWEtTEpET0hxQjJKWGprYXI3eGhIZUdzQ2RNQzVhOE51Mmx0M0pxVDdRZUZSc0xBN1JZVkxET2c2VURGUlRZSGdMZXl4QlFnSlN6RU5CMVN6U1VybDI3cHFHMWYyMWpnUEJONUZJ?oc=5",
+    "source": "Pan American Health Organization (PAHO)",
+    "published_at": "2026-05-11T17:22:15+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "title": "Andes Virus Outbreak on a Cruise Ship: Current Situation",
     "url": "https://www.cdc.gov/hantavirus/situation-summary/index.html",
     "source": "CDC",
@@ -61,6 +435,28 @@
     "id": "777a5cf8d3e9df96a258b3fb3d07a447"
   },
   {
+    "id": "49aa27d6e842b26ea617b1bcf70b4811",
+    "title": "Hantavirus outbreak exposes uncertainty about how disease spreads - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzazlQT3A1YVRzUFRwLUJSTVZLa3dFMkxFb1RwVU9nVHJDOW4wRUl1X2gyVzQwMkpWUENjSEluVWRkUGNVUEVaQ2pnREozemotd2N4bE5HLUNqSUVVdWFR?oc=5",
+    "source": "Nature",
+    "published_at": "2026-05-11T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "140f7f94519551d443bd411a6ce7fe90",
+    "title": "Hantavirus Outbreak Among Passengers on Cruise Ship - CDPH (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa241cFlXeDRZV1VmTXR1Y3pFNF9vMnFUOFJDMWZrREEyb2dlYXdtR2NuSF95LUdxM2JVTm1VTlV4emxlWElXMUVZb0ZwdWRFeFE2dnN1enp4QjJKUEgzOXFVa2hoMFpnelBwMWFnaU9PX2tWbF9ZN21UbGlhcnhKdjkwNVZ2UEhHN3UxVXRna2tKQQ?oc=5",
+    "source": "CDPH (.gov)",
+    "published_at": "2026-05-11T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "title": "Updates on Andes virus (hantavirus) outbreak on the cruise ship MV Hondius",
     "url": "https://www.government.nl/latest/weblogs/the-work-of-the-ministry-of-foreign-affairs/2026/medical-evacuation-from-cruise-ship-m-v-hondius",
     "source": "Government.nl",
@@ -74,6 +470,39 @@
       "NLD"
     ],
     "id": "f3d773f64251c018f5f9f1afe933d4d6"
+  },
+  {
+    "id": "9847d15e073b7fb8a2783d7fde7c8161",
+    "title": "Medical epidemiologist explains what to know about the cruise ship hantavirus outbreak - PBS",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUp1UElUWjE0QVAtQl9rRkRzWWhvSG1LTWpIR1NZc1NETUFYYnVsN2dqQW10ZmV2UW9qN3FsREdFenRfVF94S1hqRFhUc25WVzNfRnJVWjlKeUdVOEVVSkdxWVJ2NG4wS2tYM09TQ285VzY5OVl4dGxmUUxmU1A0YXl3T204ZXdzVnM1WDR3cWFlOTJWa2s3LWlobEI0X1NFdVBubWhqb1pXN0MwQUkzcmxZbEVFaEpyb2lDSU9iaw?oc=5",
+    "source": "PBS",
+    "published_at": "2026-05-09T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "9a930524e46513ee01ca3dde1ad9efa0",
+    "title": "2026 Multi-country Hantavirus Cluster Linked to Cruise Ship - Centers for Disease Control and Prevention | CDC (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR1BPWFMwOEJxZnFIU3p1ZS1OVnBvR2pTVFY4Z2wzekhRV3NraU9oQlc2NDdVNUIxVXFlN1ZKUUJFaWFzR3g1NGNaSUd1ZXV0ZVZaLXV5V1JZMjE0M3c?oc=5",
+    "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_at": "2026-05-08T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "cbaf381638b9453ad66409aabb02e9ff",
+    "title": "What we know about the hantavirus outbreak - Johns Hopkins University",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yZXl4RGMxcGtQN0l1UWxDVHdDeU9ub2N5TnNSM0paNERSYXZvdUFyelZFMFJpZFRuOWRmc1RrT3Q0STM5WFp6WUs3U1k4Uzl6dlNxV2tzLXpfckloUkE5aGF6ZzZuanRGeng0bC1TVUlvZmVJeGJCUERn?oc=5",
+    "source": "Johns Hopkins University",
+    "published_at": "2026-05-08T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
   },
   {
     "title": "Hantavirus cluster linked to cruise ship travel, Multi-country",
@@ -92,5 +521,126 @@
       "ESP"
     ],
     "id": "81228fe9e3cb8435eb99f083d85558e1"
+  },
+  {
+    "id": "22efcfaeb3debc770665df28da4b8bb7",
+    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
+    "source": "NPR",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "97982af43cad61b15b610de28380362e",
+    "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
+    "source": "World Health Organization (WHO)",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "981f2ed2a6a97c7dee720e88289c7a9e",
+    "title": "Hantavirus - Statement from the Virginia Department of Health - Virginia Department of Health (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRm5SclRKdUpJaXF0aGZ5MWNzTkNYTWJUaWNSV2RoN0I2WTRSQXBCV3ZBejRycTdJQlNkeFpHQzlyRXNoOTFVTGdkVzFNRXNjeWtEb1o1VXJ5cjcyaU93YjlZRnhyOTVVN0pndHB1YzhTbWFELXRvWnlPLUR0RzR6azA2Z1BoYXNlV3Yxc1I3NDVLbUpxVmZ4X1VwdWY1cFRDUUt3QzFoelU?oc=5",
+    "source": "Virginia Department of Health (.gov)",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "619382b9e8e0da1aff92f2272f282a87",
+    "title": "Hantavirus outbreak on cruise ship not ‘another COVID’, WHO says - UN News",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEX1FvU2YzcHFsNU5icmIxT3lqelBjWG5HdVEyMUFtOFNaXzJ5RHZVNUVRWTg0b3d2azlhY2RVcDUxRDNMOFJPcjZpb3YxajB0elF2QmNXdw?oc=5",
+    "source": "UN News",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "298bdebe64605d33d39cf5db3e5f6b19",
+    "title": "Hantavirus outbreak on cruise ship raises transmission concerns - UC Riverside",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZUUwUEZnbloxa1VESjh1aTV3OExWTmtHZjBhRHViVk1zUjkyUE96YzBVR0FXQ0pkSXo2Nlo1MjAtZnFMZUF2RHVETDRxZXMyNW1KcmhwYlY1N29zaXRqejhLQmNXMDUxZzZtYTB6X1JjeGhMT1NYWkVRRngtaFRxYzlzbVRtaVBOaE1uWXhacHYxOWVaSjFveWFxQlRqSF9HcE9n?oc=5",
+    "source": "UC Riverside",
+    "published_at": "2026-05-07T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "c387a60dd218455e41df204f143ed75f",
+    "title": "Cruise ship’s hantavirus outbreak puts researchers in uncharted territory - Science | AAAS",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMlhrUjJEVXZUQldZX05QZmd3Y2VBV19QMnNkQlQtV3VrajhMeXJnLXhYVGRKNlBJWVFFYkl1QXYySkJfcFZRWURnLW5fck9QTmxBOEI1di1iV1l2aDlKMkZBeHNway1KVVYwVVJicWtaeV9lam5BM2RDa0Vfd0I2NGNVZzRrOWJHLWQteEJiUVdSSkQtWGhjZWtlUDV2X0pkMHJUS1JJeW5QNmkyeVd3?oc=5",
+    "source": "Science | AAAS",
+    "published_at": "2026-05-06T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "c270c8142300dcac5c6cba75ba1c8f91",
+    "title": "Hantavirus explained: What to know after the cruise ship outbreak - Harvard Health",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenlYZmhqMFY1R1lEV0Z1Sl80UExlN1FEVDBXZlMzcm12TkctX0QyWTRya2pRb0wybUFQV0VzXy1ndWlBUU4tR1ZUSnVOTUQzMGU2RmdlVVJ6dE9VVG1lRkNCbW5ueGk1WWlnY0xiM2d2VmdiUWtlbjBEWjZZNXZkMVNpZUQwcXhqeHFvLTAyZVhVUnRmc21KTjZnRUxYdlhBSzNiMVhtNHhma3FMaXBjVGZraExhQTdZMUNQeXd5N3VrZ2s?oc=5",
+    "source": "Harvard Health",
+    "published_at": "2026-05-06T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "2728508301d922d0dec6d1fed7113193",
+    "title": "What is hantavirus? Here's what to know about how it spreads - National Geographic",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRU9sckxvVHZrdFhiWGJxMmZOWWRianhTcUFhZk5MLWdRcGxxUzBFRHlpeEc4Yzl4akp6TVAwOE9qTW93YlpTeVJSQ1lpYXBZazNmY2xaUmhRVkFIWHpsVXBUQ0NFTlFqT0h2UzViQnRYcHBRa0wxeENmdFdKSGJFeFRLc1ZUYlFCOHFJdQ?oc=5",
+    "source": "National Geographic",
+    "published_at": "2026-05-06T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "563ef2c473f2805fb6f383148b0a58f4",
+    "title": "Hantavirus crops up on a cruise ship — what scientists are watching - Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YeXhjeFJQUzBoOU5aNUo5SHFqYVp0RGFwNTlyOFFpTnlZcGpVc3RBd09MQ0FEdmEzLUkzSG1XX0NpdXdMSUl0ZlFSNkZ5bnBhOGNpYko0eC0wRjhhOHQw?oc=5",
+    "source": "Nature",
+    "published_at": "2026-05-04T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "f5fbfe651a0be69228f50d56d7cef897",
+    "title": "What is hantavirus? The rare virus linked to a deadly cruise ship outbreak - Gavi, the Vaccine Alliance",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlFXcFJSTF9YSTZrZTlsUkdJZDhZUE9kNXJHZUR4Sm1NcWR4dDVXa294em52aTByTHV6QmhQTU1tSTZaaEVGUUNGNnZpOWw4clVVdG12d3JiY3J3V0pfVFNtVVd3dVFvOU1rSHBBRTJNWkpIRlFlSW8xU01makFIVGRyNWRfTjNScDlyYzAxb0lRUlZhZGhOR3hVYw?oc=5",
+    "source": "Gavi, the Vaccine Alliance",
+    "published_at": "2026-05-04T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "a0069fcf1be47a6324c93a4b273957e0",
+    "title": "Reported Cases of Hantavirus Disease - Centers for Disease Control and Prevention | CDC (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OSUtYZ1pOOXRDY1pWUTZBSHlKYUlpUzU2R3N5WTFmMlVYOFJPOUpGak1LdmFIa3FHVV9XaXFuWThWSVlLaFpaQmoybHYzR1NaNEFyMFhVNWdaUFJONnJJZkVYaE1idFpwX0VEanZ3?oc=5",
+    "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+    "published_at": "2026-04-23T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
   }
 ]

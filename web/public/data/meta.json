@@ -1,33 +1,33 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-19T04:56:41.498999+00:00",
+  "generated_at": "2026-12-19T10:38:55.314538+00:00",
   "source_runs": {
     "who_don": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-19T04:56:31.090522+00:00",
+      "fetched_at": "2026-12-19T10:38:53.086619+00:00",
       "items": 5,
       "error": null
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-19T04:56:31.599703+00:00",
+      "fetched_at": "2026-12-19T10:38:54.384006+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
-      "ok": false,
-      "state": "error",
-      "fetched_at": "2026-12-19T04:56:31.996917+00:00",
-      "items": 0,
-      "error": "FetchError: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=hantavirus&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+      "ok": true,
+      "state": "ok",
+      "fetched_at": "2026-12-19T10:38:54.917798+00:00",
+      "items": 50,
+      "error": null
     }
   },
   "counts": {
     "outbreaks": 1,
     "countries": 13,
     "timeline_points": 35,
-    "news": 6
+    "news": 56
   }
 }

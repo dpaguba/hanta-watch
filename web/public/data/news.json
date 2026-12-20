@@ -99,17 +99,6 @@
     "country_iso3": []
   },
   {
-    "id": "29e0336473880055ff4cdefe3ba1a9d0",
-    "title": "Andes Hantavirus: What New Research Means for Clinical Preparedness - National Emerging Special Pathogens Training & Education Center",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGI3NE5Ic3QxRGFHN3V6MFJqblBCcW5lcHpOb09DTlFLMXFOY0JNNElwWUUxUzBiV1p3eVQ5NnMyYXpYUDZxYzFiS3hGNDNEbEJfWU1CZkl2OEZ1MmlHR1VJdkFPa09UUjB3MkRQV3NQbzVIZDh1SXdqYmNwWEcxQjFyVmhaSFlPd29ucW55WFk0MXFjQXNGbnlkRFk?oc=5",
-    "source": "National Emerging Special Pathogens Training & Education Center",
-    "published_at": "2026-10-23T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "7dd9c489889d063cf3221d7a00c5e758",
     "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5",
@@ -399,9 +388,9 @@
   },
   {
     "id": "0d2cb65a71d4ef44a629a9f9c230af91",
-    "title": "KDHE Monitoring Individuals with Andes Hantavirus Exposure - KDHE.ks.gov",
+    "title": "KDHE Monitoring Individuals with Andes Hantavirus Exposure - KDHE, KS (.gov)",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SUVyVTlPT3c3UUlKdGxrQjRMb0t0NEpuNk5UY3pBdUg4YXhuUjdGOEl1V1hRQ0c1VGw5SFlQVDRNZ2VmMFF0OTk0M0NDbS15bTlrSzJWUEVtTU5VNUY4bw?oc=5",
-    "source": "KDHE.ks.gov",
+    "source": "KDHE, KS (.gov)",
     "published_at": "2026-05-12T07:00:00+00:00",
     "tags": [
       "news"
@@ -593,6 +582,17 @@
     "title": "Hantavirus explained: What to know after the cruise ship outbreak - Harvard Health",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenlYZmhqMFY1R1lEV0Z1Sl80UExlN1FEVDBXZlMzcm12TkctX0QyWTRya2pRb0wybUFQV0VzXy1ndWlBUU4tR1ZUSnVOTUQzMGU2RmdlVVJ6dE9VVG1lRkNCbW5ueGk1WWlnY0xiM2d2VmdiUWtlbjBEWjZZNXZkMVNpZUQwcXhqeHFvLTAyZVhVUnRmc21KTjZnRUxYdlhBSzNiMVhtNHhma3FMaXBjVGZraExhQTdZMUNQeXd5N3VrZ2s?oc=5",
     "source": "Harvard Health",
+    "published_at": "2026-05-06T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "64fe0728dc07716559be0727800aebf4",
+    "title": "What is hantavirus? Symptoms, transmission and treatment explained - University of Florida",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LYmd4ZF93RkhVMENLRzZYZXhIeUtpOWdXVkJ6WWV5R2c1a1VkTUxRSnJhakNaYUU3bHVhYkJPdThDTXhlTjRfX0JpYjFwNElQcUE?oc=5",
+    "source": "University of Florida",
     "published_at": "2026-05-06T07:00:00+00:00",
     "tags": [
       "news"

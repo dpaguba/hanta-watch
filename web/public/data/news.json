@@ -110,17 +110,6 @@
     "country_iso3": []
   },
   {
-    "id": "657d65e2ec3d3dcc638656aee2b551c6",
-    "title": "Andes hantavirus has a secret pocket - Chemical & Engineering News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0tPRWhiRHZFLUJyZDRDbFV3NUtURzMybl9PWGNFTE5qVExWc182QzdCeS1YZjd1bWpvQ0dvd2VuUEhKcmFBU2xpdzJuamdGYjd6bFNzbHlSbEV1dXZTTHBSOVBZZ01mM3l0R0IzUDlNQVJRYXJxZVcyMDNNNUpMQV8yaXhtdGF2UmNoUlI5Sk03UzFRTW1nTG5MeTNVdmo5cXhxX3Jlaw?oc=5",
-    "source": "Chemical & Engineering News",
-    "published_at": "2026-10-23T07:00:00+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "7dd9c489889d063cf3221d7a00c5e758",
     "title": "Hantavirus species detection from viral genome sequences using explainable artificial intelligence techniques - Nature",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVlhha1VVaE1jRzZWMzFzdERqWnRLenVlTGU0VGdsTm5NZmx5Zk5QbjBuNFlsR0R6dFU3aUxIT3h1Slg0MlVWdm84Skg3R1FybDVkT0JIcHhqNUJzc3pV?oc=5",
@@ -331,6 +320,17 @@
     "country_iso3": []
   },
   {
+    "id": "428f8585e2b04d5527d024f795f13cdb",
+    "title": "Hantavirus outbreak reduced to 10 cases as ship passengers return to home countries - CIDRAP",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEdKeXJKbUI1RVRQYURod2k2U3ZackRXTnAzQUdjSTR1d1ZQcExWZ3NCdmNaaEpqRENkMEx0WE5VS3RtMWMySjJRRjR5dW5KWU1CVnFhUmF6SWo3Ti0wVGFhRG1TUnc4RkRqOGtyYWtWN053RTVSMklpN2p2eUhQOUMyZXc4eTNXcWZORTBLMjBlMW45Q0NxRWtNaGRhUGJubHRXaHJhdDdKMUtYV1JQelJn?oc=5",
+    "source": "CIDRAP",
+    "published_at": "2026-05-15T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
     "id": "490faa9e2f34cd1fc2360ca088acb673",
     "title": "Hantavirus Outbreak 2026 - Johns Hopkins Medicine",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ycG82MWo4bXhqZjRRZk9ldkJGVjVfVXd6c191UzN0djJMMDA3MXZiTTNyVEdIWC1OdzdCWFNtQTBXNzVQYk9zQXJIV015M2dJcGhFMHpCZnhwcjdBT3VySHJZdXhwS1BUY2FJ?oc=5",
@@ -534,10 +534,10 @@
     "id": "81228fe9e3cb8435eb99f083d85558e1"
   },
   {
-    "id": "22efcfaeb3debc770665df28da4b8bb7",
-    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
-    "source": "NPR",
+    "id": "97982af43cad61b15b610de28380362e",
+    "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
+    "source": "World Health Organization (WHO)",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"
@@ -545,10 +545,10 @@
     "country_iso3": []
   },
   {
-    "id": "97982af43cad61b15b610de28380362e",
-    "title": "WHO’s response to hantavirus cases linked to a cruise ship - World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelRHb3JINWxkUDFNQXF2SmExU2RscVB0YlJoTzFIdk9DTGFyMEtCS0llMzh5bHNXUkdUSWdNOWtGandBb19RLUtMd3hka0lLLVBBUjBXZHNXaTJUbWFhZmN2N1EyOGVNVlU3SmZHZmtGUXVjT3BSeHJEUGs1cHZ4Z3pmV0Q1ZTk2azlpYVJHQ0Y0dmp0OVlnVm9BSDg2eUcw?oc=5",
-    "source": "World Health Organization (WHO)",
+    "id": "22efcfaeb3debc770665df28da4b8bb7",
+    "title": "Is hantavirus the next COVID? Is the U.S. response on point? An outbreak update - NPR",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHhfenVfMEhwdTBCUjhzWkljM3hlQi1ibDJtZUZHaG9HSUplNGh2WFFtQWtzNHdvVG9iU2hkRnptX0ZWeWxmVXd0LWxkTjMtcl9GNm5ZNGFCRFJ6Sl9pZDZWZXQzdEdFRGtMdDFJbHJmQ0dGLVlIeFI4RHJUcHFnbnVrVnZiQ3k0?oc=5",
+    "source": "NPR",
     "published_at": "2026-05-07T07:00:00+00:00",
     "tags": [
       "news"

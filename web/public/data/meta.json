@@ -1,33 +1,33 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-28T16:21:00.061929+00:00",
+  "generated_at": "2026-12-29T00:58:42.288269+00:00",
   "source_runs": {
     "who_don": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-28T16:20:58.044650+00:00",
+      "fetched_at": "2026-12-29T00:58:41.531994+00:00",
       "items": 5,
       "error": null
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-28T16:20:59.070667+00:00",
+      "fetched_at": "2026-12-29T00:58:41.809083+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
-      "ok": false,
-      "state": "error",
-      "fetched_at": "2026-12-28T16:20:59.521408+00:00",
-      "items": 0,
-      "error": "FetchError: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=hantavirus&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "ok": true,
+      "state": "ok",
+      "fetched_at": "2026-12-29T00:58:41.924812+00:00",
+      "items": 50,
+      "error": null
     }
   },
   "counts": {
     "outbreaks": 1,
     "countries": 13,
     "timeline_points": 35,
-    "news": 6
+    "news": 56
   }
 }

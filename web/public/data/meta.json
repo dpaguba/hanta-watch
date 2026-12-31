@@ -1,33 +1,33 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-31T09:16:14.153503+00:00",
+  "generated_at": "2026-12-31T17:49:38.657424+00:00",
   "source_runs": {
     "who_don": {
       "ok": false,
       "state": "error",
-      "fetched_at": "2026-12-31T09:16:13.118925+00:00",
+      "fetched_at": "2026-12-31T17:49:34.944034+00:00",
       "items": 0,
       "error": "FetchError: HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20desc&$top=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2026-12-31T09:16:13.495211+00:00",
+      "fetched_at": "2026-12-31T17:49:35.909898+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
-      "ok": false,
-      "state": "error",
-      "fetched_at": "2026-12-31T09:16:13.717877+00:00",
-      "items": 0,
-      "error": "FetchError: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=hantavirus&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      "ok": true,
+      "state": "ok",
+      "fetched_at": "2026-12-31T17:49:38.172840+00:00",
+      "items": 50,
+      "error": null
     }
   },
   "counts": {
     "outbreaks": 1,
     "countries": 13,
     "timeline_points": 35,
-    "news": 5
+    "news": 55
   }
 }

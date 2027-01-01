@@ -1,25 +1,25 @@
 {
   "schema_version": "1",
-  "generated_at": "2027-01-01T06:35:13.380903+00:00",
+  "generated_at": "2027-01-01T15:44:18.015153+00:00",
   "source_runs": {
     "who_don": {
       "ok": false,
       "state": "error",
-      "fetched_at": "2027-01-01T06:35:11.719932+00:00",
+      "fetched_at": "2027-01-01T15:44:16.552452+00:00",
       "items": 0,
       "error": "FetchError: HTTPStatusError: Server error '500 Internal Server Error' for url 'https://www.who.int/api/news/diseaseoutbreaknews?$orderby=PublicationDate%20desc&$top=100'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
     },
     "ecdc": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2027-01-01T06:35:12.507675+00:00",
+      "fetched_at": "2027-01-01T15:44:17.154351+00:00",
       "items": 1,
       "error": null
     },
     "google_news": {
       "ok": true,
       "state": "ok",
-      "fetched_at": "2027-01-01T06:35:12.945978+00:00",
+      "fetched_at": "2027-01-01T15:44:17.544316+00:00",
       "items": 50,
       "error": null
     }

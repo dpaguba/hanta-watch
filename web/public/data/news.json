@@ -11,17 +11,6 @@
     "country_iso3": []
   },
   {
-    "id": "d9b36f00d6801ea70227a717a96005fc",
-    "title": "Argentina reports 3 recent cases of Andes hantavirus - Outbreak News Today",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16eWRTbjNfV1Jfel91ckpXMWs4YndxQ09jMUU0OFd0VGp4SFFxRUpRc1p5MGdDRXlpT1pGNW1xMUpGZmxtQmN3RURwREVLRTVjRU1CSXVqcW1ROENJWUI3QlZ2cllVMEdUdll4YjNzejhqSHVnWkRSb1RJYmY2QQ?oc=5",
-    "source": "Outbreak News Today",
-    "published_at": "2026-12-30T02:18:36+00:00",
-    "tags": [
-      "news"
-    ],
-    "country_iso3": []
-  },
-  {
     "id": "fbd9c15e303221600bc0f7dc754a0a20",
     "title": "Hantavirus a textbook case, but DRC conflict thwarts Ebola response - BioWorld News",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQazNERkhQUTJMWXQ4YzZkaXM3RGQ5cHA0N21NWWlXN0Y3QnI2bUNNQllwdHdGajhlaWZ6dzZuQi1odGFqX0Y4MHBXOWdSWGZCSTRhZEM2eG01RVJBTVhMUHR0MEJGZnMyYm13SXJEb2UtVmdBd1lWQ3JBY1N4bUJURy04MFFtaW1IQVZpeGpFYWtUOTVQendCaXIxNlRoUHlsVTNsNlZGcVZ3MFU?oc=5",
@@ -214,6 +203,17 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemJtTTFqM3JONmktSzlRV1drOVoxaG9oZG45Y1MydXdUYm1WUjdaMXQxeWZOLW9tNjlMWXRmd1ZYQ05hU1VTUzVOSXY2Y0xNV2VQSnZjTTNVNElPVkUya0ZKTWZPOE5wUVV0NGY5WDJlSGZ0Zk1KNmRxYzRkeXZ5dG11VEtoOVktdkl2Sm1LVjZiRzFrNkFodXoyMFplZEhnR0l2N2dUWXdGeVRUUlRQclhuNjdLLU81anc?oc=5",
     "source": "Science | AAAS",
     "published_at": "2026-06-11T07:00:00+00:00",
+    "tags": [
+      "news"
+    ],
+    "country_iso3": []
+  },
+  {
+    "id": "b3c3f02d4df7f16dc2e7ef154c690a98",
+    "title": "Single-dose mRNA vaccines against Andes hantavirus - The Lancet",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0hJZWN2YWM0eG1HemZJY2tUZGs2enlZaTd1aHBpQzhMUjhuVV9IN2txb3B6VFdSWXp1NkNwMXZuSkRsWnZYcWJ6MUlOVW9wSnZPNHY1Nk1oV2R6LW1lUlJzbXRLTkE0Z09Vbk4tSEFHRFNUQUM5ell1aTY5eVdhTThUU1Q5dlVqTmln?oc=5",
+    "source": "The Lancet",
+    "published_at": "2026-06-10T07:00:00+00:00",
     "tags": [
       "news"
     ],
@@ -625,7 +625,7 @@
     "title": "Reported Cases of Hantavirus Disease - Centers for Disease Control and Prevention | CDC (.gov)",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5OSUtYZ1pOOXRDY1pWUTZBSHlKYUlpUzU2R3N5WTFmMlVYOFJPOUpGak1LdmFIa3FHVV9XaXFuWThWSVlLaFpaQmoybHYzR1NaNEFyMFhVNWdaUFJONnJJZkVYaE1idFpwX0VEanZ3?oc=5",
     "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-    "published_at": "1970-01-01T00:00:00+00:00",
+    "published_at": "2026-04-23T07:00:00+00:00",
     "tags": [
       "news"
     ],
